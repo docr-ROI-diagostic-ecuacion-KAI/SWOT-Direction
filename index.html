@@ -898,6 +898,35 @@ a{color:inherit}
   .hero-lead{font-size:18px;line-height:1.38}
   .hero-action{font-size:19px;min-height:54px;width:100%}
 }
+
+/* DOC ROI · hero cartridge label */
+.hero-cartridge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:auto;
+  min-width:340px;
+  height:34px;
+  padding:0 18px;
+  color:#003B5C;
+  font-size:13px;
+  font-weight:900;
+  line-height:1;
+  letter-spacing:.035em;
+  text-transform:uppercase;
+}
+.hero-cartridge span{display:none}
+@media (max-width:520px){
+  .hero-cartridge{
+    min-width:0;
+    width:auto;
+    max-width:100%;
+    height:31px;
+    padding:0 14px;
+    font-size:10.5px;
+    white-space:nowrap;
+  }
+}
 /* Retire the intermediate Treatment banner completely. */
 .treatment-intro{display:none!important}
 
@@ -988,7 +1017,7 @@ a{color:inherit}
   <div class="hero-inner">
     <div class="hero-stage">
       <div class="hero-copy">
-        <div class="hero-specialization">STRATEGY SPECIALIZATION · MARKET RESEARCH STRATEGY</div><div class="hero-cartridge" aria-hidden="true"><span></span></div><h1><span>SWOT</span><span>Direction</span></h1>
+        <div class="hero-specialization">STRATEGY SPECIALIZATION · MARKET RESEARCH STRATEGY</div><div class="hero-cartridge">TREATMENT · PILL · SWOT DIRECTION</div><h1><span>SWOT</span><span>Direction</span></h1>
         <p class="hero-lead">Transform validated evidence into a prioritised SWOT, quantify strategic direction through the φ_SWOT index, and deliver a traceable diagnosis ready for executive decision-making.</p>
         <div class="hero-actions">
           <a class="hero-action primary" href="#builder" onclick="document.getElementById('demoBtn')?.click()">Load Example</a>
