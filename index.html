@@ -803,6 +803,101 @@ a{color:inherit}
   .hero-actions{grid-template-columns:1fr;gap:9px}
   .hero-action{width:100%;font-size:19px;min-height:54px}
 }
+
+/* DOC ROI · integrated hero refinement */
+.docroi-hero{
+  min-height:700px;
+  background-position:center 44%;
+}
+.docroi-hero:before{
+  background:
+    linear-gradient(90deg,rgba(0,24,38,.94) 0%,rgba(0,48,74,.84) 42%,rgba(0,59,92,.55) 72%,rgba(0,34,54,.42) 100%),
+    linear-gradient(180deg,rgba(0,14,22,.08),rgba(0,21,34,.30));
+}
+.hero-inner{
+  max-width:1240px;
+  padding-top:42px;
+  padding-bottom:70px;
+}
+.hero-stage{
+  grid-template-columns:minmax(0,690px) minmax(340px,1fr);
+  gap:54px;
+  align-items:center;
+}
+.hero-specialization{
+  font-size:20px;
+  line-height:1.1;
+  margin-bottom:22px;
+}
+.hero-cartridge{
+  width:min(365px,78vw);
+  height:31px;
+  padding:7px 16px;
+  margin-bottom:44px;
+  background:rgba(238,250,255,.96);
+}
+.docroi-hero h1{
+  max-width:720px;
+  margin-bottom:24px;
+  font-size:clamp(5.1rem,8.7vw,6.7rem);
+  line-height:.92;
+  letter-spacing:-.025em;
+  color:#fff;
+  text-shadow:0 8px 30px rgba(0,0,0,.36),0 2px 5px rgba(0,0,0,.34);
+}
+.docroi-hero h1 span{
+  display:block;
+  width:max-content;
+  max-width:100%;
+  background:transparent;
+  padding:0;
+}
+.docroi-hero h1 span + span{
+  background:transparent;
+  margin-top:-2px;
+}
+.hero-lead{
+  max-width:650px;
+  margin:0 0 28px;
+  padding:0;
+  background:transparent;
+  color:#fff;
+  font-size:24px;
+  line-height:1.42;
+  font-weight:850;
+  text-shadow:0 4px 18px rgba(0,0,0,.48),0 1px 3px rgba(0,0,0,.56);
+}
+.hero-actions{
+  gap:12px;
+}
+.hero-action{
+  min-height:58px;
+  padding:0 24px;
+  border-radius:6px;
+  font-size:22px;
+}
+.hero-video-wrap{
+  align-self:end;
+  margin:0 0 8px auto;
+}
+@media (max-width:979px){
+  .docroi-hero{min-height:auto;background-position:58% center}
+  .hero-inner{padding-top:34px;padding-bottom:50px}
+  .hero-stage{grid-template-columns:1fr;gap:32px;align-items:start}
+  .hero-specialization{font-size:17px;margin-bottom:18px}
+  .hero-cartridge{margin-bottom:34px}
+  .docroi-hero h1{font-size:clamp(4rem,15vw,5.8rem);max-width:100%}
+  .hero-lead{font-size:21px;max-width:720px}
+  .hero-video-wrap{margin:0 auto;max-width:520px}
+}
+@media (max-width:520px){
+  .hero-inner{padding-top:28px;padding-bottom:42px}
+  .hero-specialization{font-size:14px;margin-bottom:15px}
+  .hero-cartridge{width:min(314px,90vw);height:29px;margin-bottom:28px}
+  .docroi-hero h1{font-size:clamp(3.15rem,17vw,4.3rem);letter-spacing:-.015em}
+  .hero-lead{font-size:18px;line-height:1.38}
+  .hero-action{font-size:19px;min-height:54px;width:100%}
+}
 /* Retire the intermediate Treatment banner completely. */
 .treatment-intro{display:none!important}
 
