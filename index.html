@@ -682,6 +682,127 @@ a{color:inherit}
 /* Hero begins directly with the proposition. */
 .hero-copy{padding-top:6px}
 
+
+/* DOC ROI · final mockup-aligned hero header */
+.docroi-hero{
+  min-height:720px;
+  background-position:center 42%;
+}
+.docroi-hero:before{
+  background:
+    linear-gradient(90deg,rgba(2,12,20,.98) 0%,rgba(0,35,56,.88) 36%,rgba(0,59,92,.64) 70%,rgba(0,30,48,.52) 100%),
+    linear-gradient(180deg,rgba(0,12,20,.12),rgba(0,20,32,.32));
+}
+.hero-inner{
+  max-width:1320px;
+  padding-top:34px;
+  padding-bottom:64px;
+}
+.hero-stage{
+  grid-template-columns:minmax(0,720px) minmax(360px,1fr);
+  gap:58px;
+  align-items:end;
+}
+.hero-copy{
+  max-width:760px;
+  padding-top:0;
+}
+.hero-specialization{
+  color:#fff;
+  font-size:22px;
+  line-height:1.05;
+  font-weight:900;
+  letter-spacing:0;
+  text-transform:uppercase;
+  text-shadow:0 2px 12px rgba(0,0,0,.38);
+  margin:0 0 22px;
+}
+.hero-cartridge{
+  width:min(376px,80vw);
+  height:36px;
+  border-radius:999px;
+  background:#ECF8FC;
+  border:1px solid rgba(255,255,255,.92);
+  box-shadow:0 8px 22px rgba(0,0,0,.18);
+  padding:8px 17px;
+  margin:0 0 36px;
+}
+.hero-cartridge span{
+  display:block;
+  width:100%;
+  height:100%;
+  background:#05070B;
+}
+.docroi-hero h1{
+  display:block;
+  max-width:700px;
+  margin:0 0 22px;
+  color:#fff;
+  font-size:clamp(5.6rem,9.4vw,7rem);
+  line-height:.93;
+  letter-spacing:0;
+  font-weight:900;
+  text-shadow:none;
+}
+.docroi-hero h1 span{
+  display:table;
+  background:#05070B;
+  padding:0 16px 8px 0;
+}
+.docroi-hero h1 span + span{
+  margin-top:0;
+  background:linear-gradient(90deg,#05070B 0%,#05070B 64%,rgba(0,59,92,.72) 100%);
+}
+.hero-lead{
+  max-width:650px;
+  margin:0 0 18px;
+  padding:14px 16px 60px;
+  background:#05070B;
+  color:#fff;
+  font-size:27px;
+  line-height:1.32;
+  font-weight:800;
+  text-shadow:none;
+}
+.hero-actions{
+  gap:12px;
+}
+.hero-action{
+  min-height:63px;
+  padding:0 27px;
+  border-radius:6px;
+  font-size:24px;
+  line-height:1;
+  font-weight:900;
+  border-color:#fff;
+}
+.hero-action.primary,.hero-action.secondary{
+  background:#fff;
+  color:#05070B;
+  border-color:#fff;
+}
+.hero-video-wrap{
+  margin-bottom:8px;
+}
+@media (max-width:979px){
+  .docroi-hero{min-height:auto}
+  .hero-stage{grid-template-columns:1fr;align-items:start;gap:34px}
+  .hero-specialization{font-size:18px}
+  .docroi-hero h1{font-size:clamp(4rem,16vw,6rem)}
+  .hero-lead{font-size:21px;max-width:100%;padding-bottom:34px}
+  .hero-action{font-size:20px;min-height:56px}
+  .hero-video-wrap{margin:0 auto}
+}
+@media (max-width:520px){
+  .hero-inner{padding-top:28px;padding-bottom:42px}
+  .hero-specialization{font-size:14px;margin-bottom:16px}
+  .hero-cartridge{width:min(330px,92vw);height:31px;margin-bottom:28px}
+  .docroi-hero h1{font-size:clamp(3.1rem,18vw,4.4rem)}
+  .docroi-hero h1 span{padding-right:10px;padding-bottom:5px}
+  .hero-lead{font-size:18px;line-height:1.35;padding:12px 13px 28px}
+  .hero-actions{grid-template-columns:1fr;gap:9px}
+  .hero-action{width:100%;font-size:19px;min-height:54px}
+}
 /* Retire the intermediate Treatment banner completely. */
 .treatment-intro{display:none!important}
 
@@ -772,10 +893,10 @@ a{color:inherit}
   <div class="hero-inner">
     <div class="hero-stage">
       <div class="hero-copy">
-        <h1>SWOT Direction</h1>
-        <p class="hero-lead">Integrate internal and external evidence into a prioritised SWOT, calculate an operational Direction indicator and create a decision-ready handover without crossing into CAME.</p>
+        <div class="hero-specialization">STRATEGY SPECIALIZATION · MARKET RESEARCH STRATEGY</div><div class="hero-cartridge" aria-hidden="true"><span></span></div><h1><span>SWOT</span><span>Direction</span></h1>
+        <p class="hero-lead">Transform validated evidence into a prioritised SWOT, quantify strategic direction through the φ_SWOT index, and deliver a traceable diagnosis ready for executive decision-making.</p>
         <div class="hero-actions">
-          <a class="hero-action primary" href="#builder" onclick="document.getElementById('demoBtn')?.click()">Load Don Espadín Example</a>
+          <a class="hero-action primary" href="#builder" onclick="document.getElementById('demoBtn')?.click()">Load Example</a>
           <a class="hero-action secondary" href="#builder">Open Treatment</a>
         </div>
       </div>
@@ -832,7 +953,7 @@ a{color:inherit}
         </div>
         <div class="toolGrid">
           <button class="toolAction" id="newBtn" type="button"><span class="toolIcon">＋</span><span><b>New</b><small>New project</small></span></button>
-          <button class="toolAction primary" id="demoBtn" type="button"><span class="toolIcon">DE</span><span><b>Load Don Espadín</b><small>Working example</small></span></button>
+          <button class="toolAction primary" id="demoBtn" type="button"><span class="toolIcon">EX</span><span><b>Load Example</b><small>Working example</small></span></button>
           <button class="toolAction" id="resetBtn" type="button"><span class="toolIcon">↺</span><span><b>Reset</b><small>Keep project context</small></span></button>
           <button class="toolAction" id="shareQuickBtn" type="button"><span class="toolIcon">↗</span><span><b>Share</b><small>Executive summary</small></span></button>
           <button class="toolAction wide" id="printQuickBtn" type="button"><span class="toolIcon">▣</span><span><b>Print SWOT</b><small>Open SWOT and print / PDF</small></span></button>
@@ -1025,7 +1146,7 @@ function loadDemo(){state=emptyState();state.project={id:'DON-ESPADIN',name:'Don
  ['T4','Competitive Rivalry','Benchmark threat: visible competitors may already show awards, distribution, reviews, content depth or price anchors.','Threat',3,'MEDIUM']
  ];
  state.porterFactors=port.map(([id,force,factor,type,rel,confidence])=>({id,kind:'porter',force,factor,evidence:factor,implication:factor,source:'Working hypothesis — source required',type,intensity:4,relevance:4,urgency:3,confidence,evidenceStatus:'WORKING HYPOTHESIS',validated:false,unknown:false,includeSwot:true,strategicRelevance:rel,factorWeight:1}));
- syncAllSwot();syncProjectToForm();save('Don Espadín working example loaded');showView('internal');render();}
+ syncAllSwot();syncProjectToForm();save('Working example loaded');showView('internal');render();}
 function render(){syncAllSwot();renderContext();renderInternal();renderExternal();renderPhi();renderSwot();renderReporting();renderGuide();bindDynamic()}
 function renderContext(){let p=state.project;$('#ctxName').textContent=p.name||'Untitled project';$('#ctxProduct').textContent=p.product||'—';$('#ctxBuyer').textContent=p.buyerPersona||'—';$('#ctxScope').textContent=[p.market,p.geography,p.scope].filter(Boolean).join(' · ')||'Define Product + Buyer Persona to frame the diagnosis.'}
 function internalCard(f){let c=calculate(),sw=getSwot(f.id),n=sw?.strategicRelevance?norm(sw.strategicRelevance):null,w=sw?effectiveWeight(sw,c):null,con=sw?contribution(sw,c):null;return `<div class="factorCard ${f.quadrant}" data-evidence="${esc(f.id)}"><div class="factorTop"><b>${esc(f.id)} · ${esc(f.axis||'Internal')}</b><div class="factorActions"><span class="badge ${f.evidenceStatus==='CONFIRMED'?'green':f.unknown?'yellow':'gray'}">${esc(f.unknown?'UNKNOWN':f.evidenceStatus||'TO VALIDATE')}</span><button class="btn small" data-edit-internal="${esc(f.id)}">Edit</button><button class="trashBtn" type="button" data-delete-internal="${esc(f.id)}" title="Delete ${f.quadrant==='W'?'Weakness':'Strength'}" aria-label="Delete ${f.quadrant==='W'?'Weakness':'Strength'} ${esc(f.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"></path><path d="M9 7V4h6v3"></path><path d="M7 7l1 13h8l1-13"></path><path d="M10 11v5"></path><path d="M14 11v5"></path></svg></button></div></div><div style="font-size:10px;font-weight:700;line-height:1.4">${esc(f.factor)}</div><div class="tiny" style="margin-top:5px">${esc(sourceText(f))} · Confidence ${esc(f.confidence||'—')}</div><div class="factorCalcMini"><span>Rel. <b>${f.unknown?'Unknown':(sw?.strategicRelevance?sw.strategicRelevance+'/5':'—')}</b></span><span>Norm. <b>${f.unknown?'—':(n==null?'—':fmt(n))}</b></span><span>Weight <b>${f.unknown?'—':(w==null?'—':fmt(w)+'%')}</b></span><span>Contrib. <b>${f.unknown?'—':(con==null?'—':fmt(con))}</b></span><span>Valid. <b>${sw?.validated?'Yes':'No'}</b></span></div><div class="inlineCheck" style="margin-top:6px"><input type="checkbox" data-include-internal="${esc(f.id)}" ${f.includeSwot!==false?'checked':''}> include in SWOT register</div></div>`}
